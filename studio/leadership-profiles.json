@@ -1,0 +1,1119 @@
+{
+  "/": {
+    "view": "Executive briefing",
+    "goal": "Read the evidence-led story from competitive change to implications for Takeda.",
+    "metrics": [
+      [
+        "Sources",
+        524
+      ],
+      [
+        "Claims",
+        1401
+      ],
+      [
+        "Reports",
+        198
+      ]
+    ],
+    "chart": "Claim support status",
+    "values": {
+      "SUPPORTED": 1188,
+      "PARTIALLY_SUPPORTED": 166,
+      "INCONCLUSIVE": 19,
+      "NEEDS_MORE_RESEARCH": 27,
+      "CONTRADICTED": 1
+    },
+    "links": [
+      "/companies",
+      "/takeda-baseline",
+      "/future"
+    ],
+    "layout": "narrative"
+  },
+  "/companies": {
+    "view": "Competitive landscape",
+    "goal": "Compare peer operating models before opening company-specific evidence.",
+    "metrics": [
+      [
+        "Peer dossiers",
+        3
+      ],
+      [
+        "Company reports",
+        54
+      ]
+    ],
+    "chart": "Claim records by company",
+    "values": {
+      "ABBV": 339,
+      "JNJ": 331,
+      "LLY": 386,
+      "TAK": 292,
+      "MULTI": 1,
+      "INDUSTRY": 99
+    },
+    "links": [
+      "/powerhouses",
+      "/differentiators",
+      "/companies/compare"
+    ],
+    "layout": "directory"
+  },
+  "/companies/lly": {
+    "view": "Company dossier",
+    "goal": "Navigate the dossier by business, pipeline, capabilities and evidence gaps. Financial units remain as reported.",
+    "metrics": [
+      [
+        "Company-tagged reports",
+        13
+      ],
+      [
+        "Company-linked claims",
+        386
+      ],
+      [
+        "Timeline events",
+        41
+      ]
+    ],
+    "chart": "Company-linked claims by status",
+    "values": {
+      "SUPPORTED": 352,
+      "INCONCLUSIVE": 4,
+      "PARTIALLY_SUPPORTED": 25,
+      "NEEDS_MORE_RESEARCH": 5
+    },
+    "links": [
+      "/powerhouses",
+      "/pipeline",
+      "/takeda"
+    ],
+    "layout": "dossier"
+  },
+  "/companies/jnj": {
+    "view": "Company dossier",
+    "goal": "Navigate the dossier by business, pipeline, capabilities and evidence gaps. Financial units remain as reported.",
+    "metrics": [
+      [
+        "Company-tagged reports",
+        14
+      ],
+      [
+        "Company-linked claims",
+        331
+      ],
+      [
+        "Timeline events",
+        56
+      ]
+    ],
+    "chart": "Company-linked claims by status",
+    "values": {
+      "SUPPORTED": 300,
+      "PARTIALLY_SUPPORTED": 27,
+      "NEEDS_MORE_RESEARCH": 1,
+      "INCONCLUSIVE": 3
+    },
+    "links": [
+      "/powerhouses",
+      "/pipeline",
+      "/takeda"
+    ],
+    "layout": "dossier"
+  },
+  "/companies/abbvie": {
+    "view": "Company dossier",
+    "goal": "Navigate the dossier by business, pipeline, capabilities and evidence gaps. Financial units remain as reported.",
+    "metrics": [
+      [
+        "Company-tagged reports",
+        13
+      ],
+      [
+        "Company-linked claims",
+        339
+      ],
+      [
+        "Timeline events",
+        47
+      ]
+    ],
+    "chart": "Company-linked claims by status",
+    "values": {
+      "SUPPORTED": 301,
+      "PARTIALLY_SUPPORTED": 31,
+      "NEEDS_MORE_RESEARCH": 2,
+      "INCONCLUSIVE": 4,
+      "CONTRADICTED": 1
+    },
+    "links": [
+      "/powerhouses",
+      "/pipeline",
+      "/takeda"
+    ],
+    "layout": "dossier"
+  },
+  "/takeda-baseline": {
+    "view": "Company dossier",
+    "goal": "Navigate the dossier by business, pipeline, capabilities and evidence gaps. Financial units remain as reported.",
+    "metrics": [
+      [
+        "Company-tagged reports",
+        16
+      ],
+      [
+        "Company-linked claims",
+        292
+      ],
+      [
+        "Timeline events",
+        40
+      ]
+    ],
+    "chart": "Company-linked claims by status",
+    "values": {
+      "SUPPORTED": 222,
+      "PARTIALLY_SUPPORTED": 40,
+      "INCONCLUSIVE": 10,
+      "NEEDS_MORE_RESEARCH": 20
+    },
+    "links": [
+      "/powerhouses",
+      "/pipeline",
+      "/takeda"
+    ],
+    "layout": "dossier"
+  },
+  "/companies/compare": {
+    "view": "Comparative research",
+    "goal": "Read cross-company reports alongside financial and operating-model comparisons.",
+    "metrics": [
+      [
+        "Reports in scope",
+        14
+      ],
+      [
+        "Claim references (not unique)",
+        1283
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 500,
+      "PARTIALLY_SUPPORTED": 65,
+      "INCONCLUSIVE": 13,
+      "NEEDS_MORE_RESEARCH": 5
+    },
+    "links": [
+      "/powerhouses",
+      "/differentiators"
+    ],
+    "layout": "directory"
+  },
+  "/powerhouses": {
+    "view": "Financial intelligence",
+    "goal": "Compare reported financial performance without mixing USD and JPY units.",
+    "metrics": [
+      [
+        "Peer companies",
+        3
+      ],
+      [
+        "Financial datasets",
+        4
+      ],
+      [
+        "Product revenue series",
+        16
+      ]
+    ],
+    "chart": "Financial concepts by company",
+    "values": {
+      "LLY": 14,
+      "JNJ": 13,
+      "ABBV": 14,
+      "TAK": 9
+    },
+    "links": [
+      "/companies",
+      "/commercial",
+      "/pipeline"
+    ],
+    "layout": "analytics"
+  },
+  "/differentiators": {
+    "view": "Operating mechanisms",
+    "goal": "Examine the mechanisms of competitive advantage, not just company-level narratives.",
+    "metrics": [
+      [
+        "Mechanism cards",
+        14
+      ],
+      [
+        "Moat entries",
+        15
+      ]
+    ],
+    "chart": "Mechanism cards by type",
+    "values": {
+      "mechanism_card": 14,
+      "moat": 15
+    },
+    "links": [
+      "/data-ai",
+      "/takeda"
+    ],
+    "layout": "mechanisms"
+  },
+  "/commercial": {
+    "view": "Market intelligence",
+    "goal": "Trace launch, access and patient delivery to transferable commercial capabilities.",
+    "metrics": [
+      [
+        "Reports in scope",
+        11
+      ],
+      [
+        "Claim references (not unique)",
+        255
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 90,
+      "PARTIALLY_SUPPORTED": 18,
+      "INCONCLUSIVE": 3,
+      "NEEDS_MORE_RESEARCH": 4
+    },
+    "links": [
+      "/powerhouses",
+      "/policy",
+      "/takeda"
+    ],
+    "layout": "analysis"
+  },
+  "/rd": {
+    "view": "R&D intelligence",
+    "goal": "Compare approvals and setbacks alongside scientific platform and pipeline evidence.",
+    "metrics": [
+      [
+        "Approval records",
+        46
+      ],
+      [
+        "Setback records",
+        20
+      ],
+      [
+        "R&D reports",
+        23
+      ]
+    ],
+    "chart": "Approval records by company",
+    "values": {
+      "LLY": 14,
+      "JNJ": 13,
+      "ABBV": 13,
+      "TAK": 6
+    },
+    "links": [
+      "/pipeline",
+      "/companies"
+    ],
+    "layout": "analytics"
+  },
+  "/pipeline": {
+    "view": "Pipeline intelligence",
+    "goal": "Compare dated pipeline and exclusivity events; distinguish observed events from future exposure.",
+    "metrics": [
+      [
+        "Exclusivity events",
+        8
+      ],
+      [
+        "Approvals",
+        46
+      ],
+      [
+        "Setbacks",
+        20
+      ]
+    ],
+    "chart": "Exclusivity events by company",
+    "values": {
+      "ABBV": 1,
+      "TAK": 3,
+      "JNJ": 1,
+      "LLY": 3
+    },
+    "links": [
+      "/rd",
+      "/takeda-baseline"
+    ],
+    "layout": "timeline"
+  },
+  "/data-ai": {
+    "view": "Technology intelligence",
+    "goal": "Distinguish concepts, pilots, operational deployments and demonstrated outcomes.",
+    "metrics": [
+      [
+        "Maturity-tagged records",
+        110
+      ],
+      [
+        "Matrix initiatives",
+        33
+      ],
+      [
+        "Mechanism cards",
+        14
+      ]
+    ],
+    "chart": "Recorded maturity categories",
+    "values": {
+      "CONCEPT": 19,
+      "OPERATIONAL": 43,
+      "PILOT": 30,
+      "PROTOTYPE": 10,
+      "DEMONSTRATED_OUTCOME": 8
+    },
+    "links": [
+      "/observatory",
+      "/differentiators"
+    ],
+    "layout": "maturity"
+  },
+  "/observatory": {
+    "view": "Technology observatory",
+    "goal": "Distinguish concepts, pilots, operational deployments and demonstrated outcomes.",
+    "metrics": [
+      [
+        "Maturity-tagged records",
+        110
+      ],
+      [
+        "Matrix initiatives",
+        33
+      ],
+      [
+        "Mechanism cards",
+        14
+      ]
+    ],
+    "chart": "Recorded maturity categories",
+    "values": {
+      "CONCEPT": 19,
+      "OPERATIONAL": 43,
+      "PILOT": 30,
+      "PROTOTYPE": 10,
+      "DEMONSTRATED_OUTCOME": 8
+    },
+    "links": [
+      "/data-ai",
+      "/differentiators"
+    ],
+    "layout": "maturity"
+  },
+  "/partnerships": {
+    "view": "External innovation",
+    "goal": "Examine how peers acquire innovation, keeping deal announcements distinct from outcome evidence.",
+    "metrics": [
+      [
+        "Deal inventory rows",
+        56
+      ],
+      [
+        "Relationship edges",
+        49
+      ]
+    ],
+    "chart": "Deal inventory by company",
+    "values": {
+      "LLY": 17,
+      "JNJ": 13,
+      "ABBV": 16,
+      "TAK": 10
+    },
+    "links": [
+      "/ecosystem",
+      "/differentiators"
+    ],
+    "layout": "analytics"
+  },
+  "/ecosystem": {
+    "view": "Ecosystem intelligence",
+    "goal": "Inspect recorded relationships and underlying claims; edges do not establish causation.",
+    "metrics": [
+      [
+        "Deal relationship edges",
+        49
+      ],
+      [
+        "Knowledge graph nodes",
+        260
+      ]
+    ],
+    "chart": "Deal relationship types",
+    "values": {
+      "acquisition": 21,
+      "asset_acquisition": 7,
+      "co_innovation_partnership": 1,
+      "platform_distribution": 1,
+      "divestiture": 2,
+      "license": 6,
+      "license_option": 1,
+      "research_collaboration_option": 1,
+      "co_development": 1,
+      "co_commercialization": 1,
+      "license_equity_option": 1,
+      "jv_dissolution": 1,
+      "collaboration_terminated": 2,
+      "venture_platform_membership": 3
+    },
+    "links": [
+      "/partnerships",
+      "/research-graph"
+    ],
+    "layout": "network"
+  },
+  "/policy": {
+    "view": "Policy intelligence",
+    "goal": "Separate policy exposure from announcements, litigation and unresolved questions.",
+    "metrics": [
+      [
+        "Reports in scope",
+        7
+      ],
+      [
+        "Claim references (not unique)",
+        61
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 47,
+      "PARTIALLY_SUPPORTED": 7,
+      "INCONCLUSIVE": 1,
+      "NEEDS_MORE_RESEARCH": 1
+    },
+    "links": [
+      "/commercial",
+      "/uncertainty"
+    ],
+    "layout": "analysis"
+  },
+  "/takeda": {
+    "view": "Takeda implications",
+    "goal": "Assess what can transfer, what needs adaptation and what requires internal validation.",
+    "metrics": [
+      [
+        "Transfer lessons",
+        21
+      ],
+      [
+        "Public baseline capabilities",
+        16
+      ],
+      [
+        "Validation backlog",
+        14
+      ]
+    ],
+    "chart": "Public baseline capability classes",
+    "values": {
+      "EXISTING_STRENGTH": 6,
+      "EXISTING_BUT_UNDERDEVELOPED": 4,
+      "POTENTIAL_NEW_CAPABILITY": 1,
+      "EVIDENCE_GAP": 4,
+      "OTHER": 1
+    },
+    "links": [
+      "/takeda-baseline",
+      "/strategy"
+    ],
+    "layout": "mechanisms"
+  },
+  "/future": {
+    "view": "Strategic agenda",
+    "goal": "Navigate forward-looking research from domain changes to capital allocation and execution.",
+    "metrics": [
+      [
+        "Candidate bets",
+        18
+      ],
+      [
+        "Scenario portfolios",
+        3
+      ],
+      [
+        "Milestones",
+        54
+      ]
+    ],
+    "chart": "Candidate bets by horizon",
+    "values": {
+      "H1": 10,
+      "H2": 6,
+      "H3": 2
+    },
+    "links": [
+      "/strategy",
+      "/portfolio",
+      "/roadmap"
+    ],
+    "layout": "directory"
+  },
+  "/future/pharma": {
+    "view": "Future operating model",
+    "goal": "Explore domain-level hypotheses for the future pharmaceutical operating model.",
+    "metrics": [
+      [
+        "Reports in scope",
+        9
+      ],
+      [
+        "Claim references (not unique)",
+        253
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 118,
+      "PARTIALLY_SUPPORTED": 57,
+      "INCONCLUSIVE": 9,
+      "NEEDS_MORE_RESEARCH": 14
+    },
+    "links": [
+      "/future/analogies",
+      "/strategy"
+    ],
+    "layout": "analysis"
+  },
+  "/future/analogies": {
+    "view": "Platform analogies",
+    "goal": "Examine platform analogies as hypotheses, not proof that a model transfers to pharma.",
+    "metrics": [
+      [
+        "Reports in scope",
+        2
+      ],
+      [
+        "Claim references (not unique)",
+        113
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 54,
+      "PARTIALLY_SUPPORTED": 40,
+      "INCONCLUSIVE": 5,
+      "NEEDS_MORE_RESEARCH": 8
+    },
+    "links": [
+      "/future/pharma",
+      "/takeda"
+    ],
+    "layout": "analysis"
+  },
+  "/future/other": {
+    "view": "Supporting strategic cases",
+    "goal": "Read the supporting financial, investment and strategic cases in their original form.",
+    "metrics": [
+      [
+        "Reports in scope",
+        10
+      ],
+      [
+        "Claim references (not unique)",
+        604
+      ]
+    ],
+    "chart": "Referenced claims by status",
+    "values": {
+      "SUPPORTED": 163,
+      "PARTIALLY_SUPPORTED": 77,
+      "INCONCLUSIVE": 8,
+      "NEEDS_MORE_RESEARCH": 17
+    },
+    "links": [
+      "/strategy",
+      "/portfolio"
+    ],
+    "layout": "analysis"
+  },
+  "/future/scenarios": {
+    "view": "Scenario planning",
+    "goal": "Compare conditional futures and stress cases; none are forecasts.",
+    "metrics": [
+      [
+        "Scenarios",
+        5
+      ],
+      [
+        "Stress cases",
+        1
+      ]
+    ],
+    "chart": "Candidate bets by horizon (context)",
+    "values": {
+      "H1": 10,
+      "H2": 6,
+      "H3": 2
+    },
+    "links": [
+      "/portfolio",
+      "/future/council"
+    ],
+    "layout": "scenarios"
+  },
+  "/future/council": {
+    "view": "Challenge and assurance",
+    "goal": "Review dissent, counterarguments and unreviewed assumptions before advancing a bet.",
+    "metrics": [
+      [
+        "Council reviews",
+        119
+      ],
+      [
+        "Disagreements",
+        17
+      ],
+      [
+        "Counterarguments",
+        95
+      ]
+    ],
+    "chart": "Council review verdicts",
+    "values": {
+      "conditional": 64,
+      "support": 45,
+      "oppose": 10
+    },
+    "links": [
+      "/strategy",
+      "/uncertainty"
+    ],
+    "layout": "assurance"
+  },
+  "/strategy": {
+    "view": "Investment thesis",
+    "goal": "Assess each candidate bet, its prerequisites, assumptions and decision gates before committing capital.",
+    "metrics": [
+      [
+        "Candidate bets",
+        18
+      ],
+      [
+        "Assumptions",
+        37
+      ],
+      [
+        "Stage gates",
+        69
+      ]
+    ],
+    "chart": "Candidate bets by decision",
+    "values": {
+      "BUILD": 4,
+      "EXPERIMENT": 3,
+      "INVEST": 1,
+      "PARTNER": 5,
+      "REJECT": 4,
+      "DEFER": 1
+    },
+    "links": [
+      "/portfolio",
+      "/roadmap",
+      "/future/council"
+    ],
+    "layout": "decision"
+  },
+  "/portfolio": {
+    "view": "Capital allocation",
+    "goal": "Explore allocation sensitivity using research assumptions; figures are not Takeda budgets.",
+    "metrics": [
+      [
+        "Base portfolios",
+        3
+      ],
+      [
+        "Candidate bets",
+        18
+      ]
+    ],
+    "chart": "Base portfolio allocations (USD m, simulated)",
+    "values": {
+      "capital_constrained": 1130,
+      "balanced": 1920,
+      "ambitious": 3155
+    },
+    "links": [
+      "/strategy",
+      "/future/scenarios"
+    ],
+    "layout": "simulator"
+  },
+  "/roadmap": {
+    "view": "Execution roadmap",
+    "goal": "Review milestones, dependencies and decision gates as a proposed execution sequence.",
+    "metrics": [
+      [
+        "Milestones",
+        54
+      ],
+      [
+        "Stage gates",
+        69
+      ]
+    ],
+    "chart": "Proposed milestones by year",
+    "values": {
+      "2027": 19,
+      "2028": 9,
+      "2029": 6,
+      "2030": 2,
+      "2031": 3,
+      "2032": 4,
+      "2033": 2,
+      "2034": 1,
+      "2035": 2,
+      "2036": 2,
+      "2037": 1,
+      "2038": 2,
+      "2040": 1
+    },
+    "links": [
+      "/strategy",
+      "/portfolio"
+    ],
+    "layout": "timeline"
+  },
+  "/uncertainty": {
+    "view": "Evidence assurance",
+    "goal": "Inspect weak, contrary and unresolved evidence; confidence labels are not probabilities.",
+    "metrics": [
+      [
+        "Claims",
+        1401
+      ],
+      [
+        "Claims with contrary evidence",
+        113
+      ],
+      [
+        "Conflict records",
+        110
+      ]
+    ],
+    "chart": "Claim support status",
+    "values": {
+      "SUPPORTED": 1188,
+      "PARTIALLY_SUPPORTED": 166,
+      "INCONCLUSIVE": 19,
+      "NEEDS_MORE_RESEARCH": 27,
+      "CONTRADICTED": 1
+    },
+    "links": [
+      "/conflicts",
+      "/coverage"
+    ],
+    "layout": "assurance"
+  },
+  "/evidence": {
+    "view": "Research assurance",
+    "goal": "Review provenance and completeness before using evidence in decisions.",
+    "metrics": [
+      [
+        "Sources",
+        524
+      ],
+      [
+        "Claims",
+        1401
+      ],
+      [
+        "Reports",
+        198
+      ]
+    ],
+    "chart": "Sources by credibility tier",
+    "values": {
+      "T1_primary_official": 294,
+      "T2_company_published": 136,
+      "T3_independent_reporting": 80,
+      "T4_expert_opinion": 13,
+      "T5_speculative": 1
+    },
+    "links": [
+      "/encyclopedia",
+      "/sources",
+      "/coverage"
+    ],
+    "layout": "directory"
+  },
+  "/encyclopedia": {
+    "view": "Claim registry",
+    "goal": "Find original claim statements, evidence status and source locators.",
+    "metrics": [
+      [
+        "Claims",
+        1401
+      ],
+      [
+        "Supported claims",
+        1188
+      ]
+    ],
+    "chart": "Claim kinds",
+    "values": {
+      "FACT": 1262,
+      "INTERPRETATION": 108,
+      "HYPOTHESIS": 21,
+      "RECOMMENDATION": 10
+    },
+    "links": [
+      "/sources",
+      "/uncertainty"
+    ],
+    "layout": "registry"
+  },
+  "/sources": {
+    "view": "Source registry",
+    "goal": "Search publications by publisher, credibility tier and access status.",
+    "metrics": [
+      [
+        "Source records",
+        524
+      ],
+      [
+        "Credibility tiers",
+        5
+      ]
+    ],
+    "chart": "Source credibility tiers",
+    "values": {
+      "T1_primary_official": 294,
+      "T2_company_published": 136,
+      "T3_independent_reporting": 80,
+      "T4_expert_opinion": 13,
+      "T5_speculative": 1
+    },
+    "links": [
+      "/encyclopedia",
+      "/coverage"
+    ],
+    "layout": "registry"
+  },
+  "/conflicts": {
+    "view": "Audit trail",
+    "goal": "Inspect amendments and reviewer reports rather than treating every claim as settled.",
+    "metrics": [
+      [
+        "Conflict and amendment records",
+        110
+      ],
+      [
+        "Citation audit reports",
+        8
+      ]
+    ],
+    "chart": "Amendments by type",
+    "values": {
+      "status_adjusted_at_merge": 1,
+      "audit_amendment": 82,
+      "audit_proposal": 27
+    },
+    "links": [
+      "/uncertainty",
+      "/coverage"
+    ],
+    "layout": "assurance"
+  },
+  "/coverage": {
+    "view": "Coverage ledger",
+    "goal": "Identify source-family coverage and what remains unreviewed.",
+    "metrics": [
+      [
+        "Source-family ledger rows",
+        112
+      ],
+      [
+        "Registered sources",
+        524
+      ]
+    ],
+    "chart": "Coverage ledger status",
+    "values": {
+      "partially_reviewed": 36,
+      "reviewed": 42,
+      "not_started": 23,
+      "discovered": 11
+    },
+    "links": [
+      "/sources",
+      "/method"
+    ],
+    "layout": "registry"
+  },
+  "/method": {
+    "view": "Research methodology",
+    "goal": "Understand the protocol and rubric used to gather and judge evidence.",
+    "metrics": [
+      [
+        "Method reports",
+        5
+      ],
+      [
+        "Workflow nodes",
+        26
+      ]
+    ],
+    "chart": "Research workflow node status",
+    "values": {
+      "done": 25,
+      "pending": 1
+    },
+    "links": [
+      "/research-graph",
+      "/runs"
+    ],
+    "layout": "analysis"
+  },
+  "/research-graph": {
+    "view": "Research workflow",
+    "goal": "Inspect research dependencies in the process map.",
+    "metrics": [
+      [
+        "Workflow nodes",
+        26
+      ],
+      [
+        "Workflow edges",
+        33
+      ]
+    ],
+    "chart": "Workflow node status",
+    "values": {
+      "done": 25,
+      "pending": 1
+    },
+    "links": [
+      "/method",
+      "/runs"
+    ],
+    "layout": "network"
+  },
+  "/runs": {
+    "view": "Research operations",
+    "goal": "Review experiments, questions and the outstanding research backlog.",
+    "metrics": [
+      [
+        "Experiment records",
+        5
+      ],
+      [
+        "Backlog records",
+        6
+      ]
+    ],
+    "chart": "Backlog records by priority",
+    "values": {
+      "1": 4,
+      "2": 2
+    },
+    "links": [
+      "/state",
+      "/method"
+    ],
+    "layout": "registry"
+  },
+  "/state": {
+    "view": "Research status",
+    "goal": "Review the supplied snapshot and remaining work.",
+    "metrics": [
+      [
+        "Tracked dataset categories",
+        13
+      ],
+      [
+        "Reports",
+        198
+      ],
+      [
+        "Indexed passages",
+        3214
+      ]
+    ],
+    "chart": "Selected research record counts",
+    "values": {
+      "timeline_events": 184,
+      "approvals": 46,
+      "setbacks": 20,
+      "deal_inventory_rows": 56,
+      "takeda_backlog": 14
+    },
+    "links": [
+      "/runs",
+      "/coverage"
+    ],
+    "layout": "assurance"
+  },
+  "/reports": {
+    "view": "Research library",
+    "goal": "Find complete research reports by topic and title.",
+    "metrics": [
+      [
+        "Reports",
+        198
+      ],
+      [
+        "Research pillars",
+        9
+      ]
+    ],
+    "chart": "Reports by pillar",
+    "values": {
+      "evidence": 64,
+      "companies": 54,
+      "takeda": 16,
+      "dataai": 6,
+      "commercial": 7,
+      "partnerships": 6,
+      "rd": 7,
+      "policy": 7,
+      "future": 31
+    },
+    "links": [
+      "/evidence",
+      "/encyclopedia"
+    ],
+    "layout": "registry"
+  },
+  "/ask": {
+    "view": "Research Q&A",
+    "goal": "Ask the corpus using grounded search or server-side synthesis.",
+    "metrics": [
+      [
+        "Indexed passages",
+        3214
+      ],
+      [
+        "Claim records",
+        1401
+      ]
+    ],
+    "chart": "Evidence kinds",
+    "values": {
+      "FACT": 1262,
+      "INTERPRETATION": 108,
+      "HYPOTHESIS": 21,
+      "RECOMMENDATION": 10
+    },
+    "links": [
+      "/encyclopedia",
+      "/coverage"
+    ],
+    "layout": "qa"
+  }
+}
